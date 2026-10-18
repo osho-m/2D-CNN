@@ -1,10 +1,10 @@
 # 2D-CNN — CIFAR-10 Image Classification
 
-A deep learning project that implements a **2D Convolutional Neural Network (CNN)** to classify images from the CIFAR-10 dataset into 10 distinct categories using Keras and TensorFlow.
+The model takes a CIFAR-10 image and predicts one of ten classes. The notebook builds and trains a convolutional network with Keras and TensorFlow.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 The CIFAR-10 dataset contains 60,000 colour images (32×32 pixels) across 10 classes. This project builds, trains, and evaluates a multi-layer CNN to accurately classify these images using convolutional feature extraction and regularisation techniques.
 
@@ -12,7 +12,7 @@ The CIFAR-10 dataset contains 60,000 colour images (32×32 pixels) across 10 cla
 
 ---
 
-## 🧠 Model Architecture
+## Model Architecture
 
 The CNN is built using Keras Sequential API with the following layers:
 
@@ -30,7 +30,7 @@ The CNN is built using Keras Sequential API with the following layers:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python 3.x
 - Keras / TensorFlow
@@ -39,7 +39,7 @@ The CNN is built using Keras Sequential API with the following layers:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 2D-CNN/
@@ -50,7 +50,7 @@ The CNN is built using Keras Sequential API with the following layers:
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -66,7 +66,7 @@ jupyter notebook Code/CIFAR_10_2D_CNN.ipynb
 
 ---
 
-## 📊 Workflow
+## Workflow
 
 1. **Load Libraries** — Keras, NumPy, Matplotlib
 2. **Load Dataset** — CIFAR-10 via `keras.datasets`
@@ -79,7 +79,7 @@ jupyter notebook Code/CIFAR_10_2D_CNN.ipynb
 
 ---
 
-## 📈 Sample Output
+## Sample Output
 
 Example training images from the dataset:
 
@@ -98,7 +98,7 @@ Example training images from the dataset:
 
 ---
 
-## 🔍 Key Concepts Demonstrated
+## Key Concepts Demonstrated
 
 - **Convolutional Feature Extraction** — Using Conv2D layers to detect spatial patterns
 - **Regularisation** — Dropout layers to reduce overfitting
@@ -108,14 +108,14 @@ Example training images from the dataset:
 
 ---
 
-## 📚 Dataset Reference
+## Dataset Reference
 
 - [CIFAR-10 Dataset](https://www.cs.toronto.edu/~kriz/cifar.html) — Krizhevsky, 2009
 - Loaded directly via `keras.datasets.cifar10`
 
 ---
 
-## 👤 Author
+## Author
 
 **Osho Muralidaran**  
 [LinkedIn](https://www.linkedin.com/in/osho-m) · [GitHub](https://github.com/osho-m)

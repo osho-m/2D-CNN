@@ -24,9 +24,7 @@ The CNN is built using Keras Sequential API with the following layers:
 | Flatten | Converts 2D feature maps to 1D vector |
 | Dense | Fully connected layers for classification |
 
-**Optimiser:** SGD (Stochastic Gradient Descent)  
-**Loss Function:** Categorical Crossentropy  
-**Callbacks:** EarlyStopping, ModelCheckpoint
+The notebook compiles the model with Adam and categorical cross-entropy. It fits 50 epochs with batches of 32 and reserves 20% of the training images for validation. Only `ModelCheckpoint` appears in the callback list.
 
 ---
 
@@ -55,7 +53,7 @@ The CNN is built using Keras Sequential API with the following layers:
 ### Prerequisites
 
 ```bash
-pip install tensorflow keras numpy matplotlib
+python -m pip install notebook tensorflow keras numpy matplotlib
 ```
 
 ### Run the Notebook
@@ -73,15 +71,15 @@ jupyter notebook Code/CIFAR_10_2D_CNN.ipynb
 3. **Explore Data** — Visualise sample images and class distribution
 4. **Preprocess** — Normalise pixel values, one-hot encode labels
 5. **Build Model** — Define CNN architecture using Sequential API
-6. **Train Model** — Fit with EarlyStopping and ModelCheckpoint callbacks
-7. **Evaluate** — Assess accuracy and loss on test set
-8. **Visualise Results** — Plot training/validation curves
+6. **Train** — [Keep the best validation checkpoint](docs/checkpoints.md) before saving the last epoch.
+7. **Compare curves** — Inspect the saved [accuracy](Images/Accuracy.PNG) and [loss](Images/Loss.PNG) plots.
+8. **Predict** — The final loop counts predicted classes for 100 images. [Measure accuracy on the full test set](docs/test-set.md) to check which predictions are correct.
 
 ---
 
 ## Sample Output
 
-Example training images from the dataset:
+[View example training images](Data/CIFAR%2010.PNG). The output indices map to these classes.
 
 | Label Index | Class |
 |---|---|
@@ -102,7 +100,7 @@ Example training images from the dataset:
 
 - **Convolutional Feature Extraction** — Using Conv2D layers to detect spatial patterns
 - **Regularisation** — Dropout layers to reduce overfitting
-- **Callbacks** — EarlyStopping to avoid overtraining; ModelCheckpoint to save best weights
+- **Checkpoint selection** — Save the model when validation accuracy improves
 - **Data Preprocessing** — Pixel normalisation and one-hot encoding
 - **Multi-class Classification** — Softmax output over 10 categories
 
